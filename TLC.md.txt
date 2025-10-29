@@ -1,0 +1,48 @@
+## Teorema del Límite Central (TLC): Ejemplo Práctico
+
+El siguiente ejemplo ilustra cómo se aplica el Teorema del Límite Central (TLC) para calcular probabilidades sobre la media muestral, incluso cuando la distribución de la población es desconocida (no Normal).
+
+### Escenario: Tiempos de Entrega de Paquetes
+
+Una empresa de logística tiene tiempos de entrega de paquetes que siguen una distribución desconocida (no Normal).
+
+**Datos Poblacionales:**
+* Media ($\mu$): 8 días
+* Desviación estándar ($\sigma$): 4 días
+
+**Pregunta:**
+* ¿Cuál es la probabilidad de que una **muestra de $n=49$** entregas tenga una media muestral ($\bar{X}$) **menor o igual a $7$ días**?
+
+---
+
+### Solución Paso a Paso
+
+#### 1. Aplicación del Teorema del Límite Central
+
+Dado que el tamaño de la muestra ($n=49$) es mayor que $30$, el **TLC** nos permite asumir que la distribución de las medias muestrales ($\bar{X}$) es aproximadamente **Normal**, independientemente de la distribución original.
+
+#### 2. Calcular el Error Estándar ($\sigma_{\bar{X}}$)
+
+$$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
+
+Sustituyendo los valores:
+
+$$\sigma_{\bar{X}} = \frac{4}{\sqrt{49}} = \frac{4}{7} \approx 0.5714\text{ días}$$
+
+#### 3. Estandarización del Valor ($\bar{X}=7$)
+
+Convertimos el valor de la media muestral ($\bar{X}=7$) en una puntuación $Z$.
+
+$$Z = \frac{\bar{X} - \mu_{\bar{X}}}{\sigma_{\bar{X}}}$$
+
+Sustituyendo los valores:
+
+$$Z = \frac{7 - 8}{0.5714} = \frac{-1}{0.5714} \approx -1.75$$
+
+#### 4. Búsqueda de la Probabilidad
+
+$$P(\bar{X} \le 7) = P(Z \le -1.75) = 0.0401$$
+
+### Conclusión
+
+La probabilidad de que el promedio de $49$ entregas sea de $7$ días o menos es de **$4.01\%$**.
